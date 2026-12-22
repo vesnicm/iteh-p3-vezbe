@@ -1,0 +1,17 @@
+BACKEND IMAGE
+IMAGE                       ID             DISK USAGE   CONTENT SIZE   EXTRA
+mv20230138-backend:latest   807e0d8a13bc        305MB         74.6MB   U    
+
+BACKEND CONTAINER
+CONTAINER ID   IMAGE                COMMAND                  CREATED             STATUS             PORTS                                         NAMES
+0e23b82e9dbd   mv20230138-backend   "docker-entrypoint.s…"   About an hour ago   Up About an hour   0.0.0.0:6001->5000/tcp, [::]:6001->5000/tcp   mv20230138-provera
+
+BACKEND LOGS
+
+> memory-backend@1.0.0 dev
+> node --watch server.js
+
+memory backend listening on port 5000
+
+BACKEND HEALTH
+{"status":"running","success":false,"service":"memory-backend","database":"unavailable","error":"getaddrinfo ENOTFOUND database"}
